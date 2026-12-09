@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="DARKGPT-LK — Sinhala and English cybersecurity and technology learning assistant.">
+  <title>DARKGPT-LK | Cyber Learning AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="/"><span class="brand-mark">D</span><span><b>DARKGPT<span>-LK</span></b><small>CYBER LEARNING AI</small></span></a>
+      <button id="new-chat" class="new-chat">＋ <span data-en="New chat" data-si="අලුත් සංවාදයක්">New chat</span></button>
+      <div class="side-label" data-en="LEARNING MODES" data-si="ඉගෙනුම් අංශ">LEARNING MODES</div>
+      <button class="mode active" data-prompt="Teach me the basics of cybersecurity in a beginner-friendly way.">⌘ <span>Cybersecurity</span></button>
+      <button class="mode" data-prompt="Teach me Python programming with a simple beginner example.">⌁ <span>Programming</span></button>
+      <button class="mode" data-prompt="Explain how to protect my home Wi-Fi network safely.">◉ <span>Network safety</span></button>
+      <button class="mode" data-prompt="Explain this code and point out possible bugs. I will paste it next.">▣ <span>Code explainer</span></button>
+      <div class="sidebar-bottom"><span class="status-dot"></span> <span data-en="Learning mode · Safe & legal" data-si="ඉගෙනුම් මාදිලිය · ආරක්ෂිතයි">Learning mode · Safe & legal</span></div>
+    </aside>
+    <section class="main-panel">
+      <header class="topbar">
+        <div class="mobile-brand">DARKGPT-LK <span> / AI</span></div>
+        <div class="top-actions"><span class="online"><i></i><span data-en="SYSTEM READY" data-si="පද්ධතිය සූදානම්">SYSTEM READY</span></span><button id="lang-toggle" class="lang-btn">සිංහල</button></div>
+      </header>
+      <section id="welcome" class="welcome">
+        <div class="eyebrow"><span></span> YOUR CYBER LEARNING COMPANION</div>
+        <h1>Think deeper.<br><em>Learn smarter.</em></h1>
+        <p data-en="Explore cybersecurity, coding and technology — safely, one step at a time." data-si="Cybersecurity, coding සහ තාක්ෂණය ආරක්ෂිතව පියවරෙන් පියවර ඉගෙන ගන්න.">Explore cybersecurity, coding and technology — safely, one step at a time.</p>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="What is ethical hacking? Explain in simple Sinhala."><span>⌁</span><b>Ethical hacking</b><small>Start with the basics</small></button>
+          <button class="suggestion" data-prompt="Give me a beginner-friendly Python lesson."><span>⌘</span><b>Learn Python</b><small>Build your first skills</small></button>
+          <button class="suggestion" data-prompt="How can I make my accounts and passwords safer?"><span>◇</span><b>Online safety</b><small>Protect your accounts</small></button>
+        </div>
+      </section>
+      <section id="chat" class="chat hidden" aria-live="polite"></section>
+      <div class="composer-wrap">
+        <form id="chat-form" class="composer">
+          <textarea id="message" rows="1" maxlength="6000" placeholder="Ask DARKGPT-LK anything about technology..." aria-label="Your message"></textarea>
+          <button id="send" type="submit" aria-label="Send message"><span>➤</span></button>
+        </form>
+        <div class="composer-meta"><span data-en="Enter to send · Shift + Enter for a new line" data-si="යැවීමට Enter · අලුත් පේළියකට Shift + Enter">Enter to send · Shift + Enter for a new line</span><span>AI can make mistakes. Verify important information.</span></div>
+      </div>
+      <footer>Built for learning. <b>Use your skills responsibly.</b></footer>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
